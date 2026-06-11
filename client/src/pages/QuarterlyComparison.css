@@ -1,0 +1,30 @@
+.compare-selectors {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.selector-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selector-group label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.selector-group select {
+  min-width: 280px;
+}
+
+.selector-arrow {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+  padding-bottom: 8px;
+}
